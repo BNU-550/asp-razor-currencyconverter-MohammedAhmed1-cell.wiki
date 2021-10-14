@@ -10,6 +10,7 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 [Form code](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/main/Index.cshtml) 
+[Form code 2](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Pages/Index.cshtml.cs)
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/main/Screenshot%202021-10-09%20091552.png)
 
@@ -18,7 +19,8 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[Form code](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Pages/Currency.cshtml)
+[Form code 2](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Pages/Currency.cshtml.cs)
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Images/Screenshot%202021-10-14%20105622.png)
 
