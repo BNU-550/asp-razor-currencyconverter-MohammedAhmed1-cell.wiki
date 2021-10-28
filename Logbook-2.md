@@ -100,8 +100,6 @@ All 3 concept are very different with Model first being about databases which us
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
-
 ## Question 7 (2 mark): 
 
 Adding a model and saffolding a model.
