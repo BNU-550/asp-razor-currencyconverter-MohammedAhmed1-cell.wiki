@@ -102,5 +102,7 @@ All 3 concept are very different with Model first being about databases which us
 
 ## Question 7 (2 mark): 
 
+Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
+
 Adding a model and saffolding a model.
 
