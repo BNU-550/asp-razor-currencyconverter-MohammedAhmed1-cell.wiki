@@ -40,8 +40,13 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Migrations code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Data)
+
+[Movies.cs](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Models/Movie.cs)
+
+[Movie code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Views/Movies)
+
+![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Images)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
