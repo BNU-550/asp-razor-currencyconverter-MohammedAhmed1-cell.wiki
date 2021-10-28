@@ -22,7 +22,7 @@ Screenshot your code and working UI where appropriate
 
 [Index code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/blob/master/Pages/Movies/Index.cshtml)
 
-![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Images/MVC%20movies.jpg)
+
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -46,7 +46,7 @@ Screenshot your code and working UI where appropriate
 
 [Movie code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Views/Movies)
 
-![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Images)
+![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Images/MVC%20movies.jpg)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
