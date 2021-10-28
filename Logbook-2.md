@@ -1,0 +1,108 @@
+# ASP.net Web Apps Logbook 2
+
+## Task 1 Razor Pages Movies (8 Marks)
+
+Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
+
+[ASP.NET Core 5.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)     
+[GitHub Classroom Repository Link](https://classroom.github.com/a/Q4VLQ4bn)
+
+Provide suitable evidence in the form of screenshots that you have:
+
+1. Successfully created a Razor Pages App
+2. Added a model
+3. Scaffolded the model 
+4. Added your 3 favourite movies
+
+Screenshot your code and working UI where appropriate
+
+[Movies code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/tree/master/Models)
+
+[Create code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/blob/master/Pages/Movies/Create.cshtml)
+
+[Index code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/blob/master/Pages/Movies/Index.cshtml)
+
+![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/blob/master/Images/Screenshot%202021-10-22%20184754.png)
+
+ 
+## Task 2 MVC Movies (8 Marks)
+
+Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
+
+[ASP.NET Core 5.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)     
+[GitHub Classroom Repository Link](https://classroom.github.com/a/XsXjq5mZ)
+
+Provide suitable evidence in the form of screenshots that you have:
+1. Created an MVC App
+2. Added and model
+3. Scaffolded a model
+4. Added your three favourite movies
+
+Screenshot your code and working UI where appropriate
+
+[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+## Task 3 Razor Pages Contoso (10 marks)
+
+Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
+
+ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
+
+Provide suitable evidence in the form of screenshots that you have:
+5. Successfully setup the ASP.NET core web app
+6. Configured a model
+7. Scaffolded the model 
+8. Initialised a database and seeded the database
+
+Use test data where the first five student names are people you know.
+
+Screenshot your code and working UI where appropriate
+
+[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+## Task 4 MVC Contoso (10 marks)
+
+Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
+
+ASP.NET Core 5.0 MVC Contoso Tutorial 
+
+Provide suitable evidence in the form of screenshots that you have:
+5. Successfully setup the ASP.NET core web app
+6. Configured a model
+7. Scaffolded the model 
+8. Initialised a database and seeded the database 
+
+Use test data where the first five student names are people you know.
+
+Screenshot your code and working UI where appropriate
+
+[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+## Question 5 (1 mark)
+
+Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
+
+It enables developers to visually design models and mapping of database.
+
+## Question 6 (6 marks)
+
+Research the following concepts and explain in your own words what they are and how they differ from each other 
+- Database First: It allows you to reverse engineer a model from an existing database.
+
+- Model First: It defines your model in an EF designer then generate SQL, which will create a database schema to watch your model and then execute the SQL to create a schema in your database.
+
+- Code First: you focus on the domain of your app and start creating classes for your domain entity.
+
+All 3 concept are very different with Model first being about databases which uses SQL a type of interface which does use code to experiment different ways of using a database in SQL. While database first reverses a model from an existing database, it only does one command. With code first its all about coding your domain with lots of classes and making it work just by doing code.
+
+(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
+
+[INSERT ANSWER HERE]
+
+## Question 7 (2 mark): 
+
+Adding a model and saffolding a model.
+
