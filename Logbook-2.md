@@ -16,11 +16,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[Movies code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/tree/master/Models)
 
-[Create code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/blob/master/Pages/Movies/Create.cshtml)
-
-[Index code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell/blob/master/Pages/Movies/Index.cshtml)
 
 ![](https://github.com/BNU-550/asp-razor-movies-MohammedAhmed1-cell/blob/master/Images/Screenshot%202021-10-22%20184754.png)
  
