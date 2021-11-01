@@ -44,8 +44,11 @@ This is called ternary operator, which can be used as if-else. Or in C#
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
 a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm.
+
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
+
 c) Can you use C# code in your Views? (yes/no – and then explain)
+
 d) Explain the MVVM design pattern used by Razor Pages
 
 a) Models is the representation of the data being posted to the Controller, the data being worked on in a View or the representation of the domain specific entities. 
