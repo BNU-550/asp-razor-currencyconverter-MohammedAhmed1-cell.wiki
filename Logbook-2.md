@@ -16,7 +16,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-
+[Code](https://github.com/BNU-550/asp-razor-movies-MohammedAhmed1-cell)
 
 ![](https://github.com/BNU-550/asp-razor-movies-MohammedAhmed1-cell/blob/master/Images/Screenshot%202021-10-22%20184754.png)
  
@@ -35,11 +35,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[Migrations code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Data)
-
-[Movies.cs](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Models/Movie.cs)
-
-[Movie code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/tree/master/Views/Movies)
+[code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1)
 
 ![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Images/MVC%20movies.jpg)
 
@@ -79,8 +75,9 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[code](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/tree/master/ASP-MVC-Contoso)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/MVC%20Contoso.jpg)
 
 ## Question 5 (1 mark)
 
