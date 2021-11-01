@@ -35,7 +35,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1)
+[Code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1)
 
 ![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Images/MVC%20movies.jpg)
 
@@ -75,7 +75,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[code](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/tree/master/ASP-MVC-Contoso)
+[Code](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/tree/master/ASP-MVC-Contoso)
 
 ![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/MVC%20Contoso.jpg)
 
