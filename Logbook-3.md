@@ -16,7 +16,9 @@ Provide evidence for the following in the form of screenshots:
 -	Update Edit page/view
 -	Update Delete page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Code](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/tree/master/ASP_RazorContoso)
+
+![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Razor%20Con%202.jpg)
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
