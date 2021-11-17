@@ -33,4 +33,10 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Code](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/tree/master/ASP-MVC-Contoso)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/Razor%20Con%203.jpg)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/Razor%20Con%204.jpg)
+
+https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/Razor%20Con%205.jpg
