@@ -32,6 +32,8 @@ Explain the difference between client-side code and server-side code.
 
 Client side code is basically a code that runs in your browser and server side code is having full access to the server OS and can choose the type of programming language.
 
+[Refrence](https://www.bbc.co.uk/bitesize/guides/znkqn39/revision/3)
+
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
