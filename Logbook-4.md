@@ -13,9 +13,13 @@
 
 6. What is an Issue - is a tracking tool that is integrated with your GitHub repository.
 
+[Reference](https://hackernoon.com/understanding-git-fcffd87c15a3)
+
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
 Minification is the process of removing all unnecessary characters from the source code of interpreted programming languages or markup languages without changing its functionality. It's useful because, it's one of the main methods used to reduce load times and bandwidth usage on websites.
+
+[Reference](https://www.imperva.com/learn/performance/minification/)
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
@@ -26,10 +30,16 @@ Bootstrap accelerates the creation of layouts by providing a great number of tem
 
 The grid system is built on 12 columns.
 
+[Reference](https://f5-studio.com/articles/what-is-user-interface-design-and-why-is-it-important/)
+
+[Reference 2](https://getbootstrap.com/docs/4.1/layout/grid/)
+
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
 The login and sign up are already built in when you start your program. It's also an open-source, server-side web-application framework designed for web development to produce dynamic web pages.
+
+[Reference](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity)
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -45,11 +55,15 @@ This is called ternary operator, which can be used as if-else. Or in C#
 
 a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm.
 
+[a) Reference](https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c1)
+
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
 
 c) Can you use C# code in your Views? (yes/no – and then explain)
 
 d) Explain the MVVM design pattern used by Razor Pages
+
+[d) Reference](https://www.learnrazorpages.com/razor-pages/pagemodel)
 
 a) Models is the representation of the data being posted to the Controller, the data being worked on in a View or the representation of the domain specific entities. 
 
