@@ -7,6 +7,8 @@ Adding scaffolding to your project when you want to quickly add code that intera
 
 Using scaffolding can reduce the amount of time to develop standard data operations in your project.
 
+[Reference](https://docs.microsoft.com/en-us/aspnet/visual-studio/overview/2013/aspnet-scaffolding-overview)
+
 ## Task 3 (20 marks) – Create, Read, Update and Delete
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial page above: (you can choose MVC or Razor Pages)
