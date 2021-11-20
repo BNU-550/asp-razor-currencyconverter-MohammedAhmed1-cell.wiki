@@ -85,6 +85,8 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 
 It enables developers to visually design models and mapping of database.
 
+[Reference](https://stackoverflow.com/questions/11071149/entity-framework-vs-direct-data-access)
+
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
