@@ -15,6 +15,8 @@ is entered.
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/main/Screenshot%202021-10-09%20091552.png)
 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Images/Logbook%201%20pic.jpg)
+
 
 ## Task 2 (4 marks)
 
@@ -25,6 +27,8 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 [Form code 2](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Pages/Currency.cshtml.cs)
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Images/Screenshot%202021-10-14%20105622.png)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-MohammedAhmed1-cell/blob/master/Razor%20Currency%20Converter/Images/Logbook%201%20pic%202.jpg)
 
 ## Question 3 (2 marks)
 
