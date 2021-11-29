@@ -19,6 +19,8 @@ Screenshot your code and working UI where appropriate
 [Code](https://github.com/BNU-550/asp-razor-movies-MohammedAhmed1-cell)
 
 ![](https://github.com/BNU-550/asp-razor-movies-MohammedAhmed1-cell/blob/master/Images/Screenshot%202021-10-22%20184754.png)
+
+![](https://github.com/BNU-550/asp-razor-movies-MohammedAhmed1-cell/blob/master/Images/Logbook%202%20pic%201.jpg)
  
 ## Task 2 MVC Movies (8 Marks)
 
@@ -38,6 +40,8 @@ Screenshot your code and working UI where appropriate
 [Code](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1)
 
 ![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Images/MVC%20movies.jpg)
+
+![](https://github.com/BNU-550/asp-mvc-movies-MohammedAhmed1-cell-1/blob/master/Images/Logbook%202%20pic%202.jpg)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -59,6 +63,9 @@ https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/tree/master/ASP
 
 ![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Razor%20Contoso.jpg)
 
+![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%202%20pic%203.jpg)
+
+![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%202%20pic%204.jpg)
 ## Task 4 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
@@ -78,6 +85,10 @@ Screenshot your code and working UI where appropriate
 [Code](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/tree/master/ASP-MVC-Contoso)
 
 ![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/MVC%20Contoso.jpg)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/Logbook%202%20pic%206.jpg)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-MohammedAhmed1-cell/blob/master/ASP-MVC-Contoso/Images/Logbook%202%20pic%207.jpg)
 
 ## Question 5 (1 mark)
 
