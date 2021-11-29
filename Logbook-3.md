@@ -24,6 +24,8 @@ Provide evidence for the following in the form of screenshots:
 
 ![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Razor%20Con%202.jpg)
 
+![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%203%20pic%201.jpg)
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
