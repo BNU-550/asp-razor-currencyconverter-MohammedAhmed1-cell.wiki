@@ -27,4 +27,6 @@ Complex data model:
 
 ![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%205%20pic%201.jpg)
 
-https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%205%20pic%202.jpg)
+![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%205%20pic%202.jpg)
+
+![](https://github.com/BNU-550/asp-razor-contoso-MohammedAhmed1-cell/blob/master/ASP_RazorContoso/Images/Logbook%205%20pic%204.jpg)
