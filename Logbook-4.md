@@ -75,4 +75,6 @@ b) It should be placed inside the controller.
 
 c) Yes because its a cshtml folder and you can also add single c# files to it as well. You can do this by going to the solution explorer => Views Folder => Right-click on “Home” Folder >> go to “Add” >> Click on [New Item] as follow. Select MVC 5 View Page with Layout(Razor) from "Add New Item" window and provide the required name like "ViewPageWithLayout. cshtml" click on "Add" button as follow.
 
-d) The MVVM pattern is applied to applications where the presentation and model share the same layer.
+d) The MVVM pattern is applied to applications where the presentation and model share the same layer. Model-View-ViewModel (MVVM) is a software design pattern that is structured to separate program logic and user interface controls. MVVM is also known as model-view-binder. Like many other design patterns, MVVM helps organize code and break programs into modules to make development, updating and reuse of code simpler and faster. The pattern is often used in Windows and web graphics presentation software.
+
+[Reference](https://whatis.techtarget.com/definition/Model-View-ViewModel)
