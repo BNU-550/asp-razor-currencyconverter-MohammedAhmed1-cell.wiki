@@ -115,5 +115,7 @@ All 3 concept are very different with Model first being about databases which us
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-Adding a model and saffolding a model.
+Adding a model and saffolding a model. Also we are also using Code-First development which is mainly useful in Domain Driven Design. In the Code-First approach, you focus on the domain of your application and start creating classes for your domain entity rather than design your database first and then create the classes which match your database design.
+
+[Reference](https://www.entityframeworktutorial.net/code-first/what-is-code-first.aspx)
 
